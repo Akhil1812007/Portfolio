@@ -4,9 +4,12 @@
       <p class="subtitle">Feel free to reach out through the form or connect with me on social platforms.</p>
   
       <!-- Contact Info -->
-      <div class="contact-info">
-        <p>📧 Email: <a href="mailto:akhil@example.com">akhil@example.com</a></p>
-        <p>📞 Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+
+      <div class="social-links">
+        <a href="mailto:akhil@example.com" target="_blank">akhil@example.com</a>
+        <a href="mailto:akhil@example.com" target="_blank">akhil@example.com</a>
+
+        
       </div>
   
       <!-- Contact Form -->
@@ -52,8 +55,10 @@
   }
   
   .contact-info {
-    margin-bottom: 1.5rem;
+    margin: 1.5rem;
     font-size: 1rem;
+    display: inline-flex;
+    color: black;
   }
   
   .contact-form {
@@ -90,17 +95,18 @@
     display: flex;
     justify-content: center;
     gap: 1.5rem;
+    margin: 2rem;
   }
   
   .social-links a {
     text-decoration: none;
-    color: #2563eb;
+    color: #111112;
     font-weight: 600;
     transition: color 0.3s;
   }
   
   .social-links a:hover {
-    color: #1d4ed8;
+    color: white;
   }
   </style>
   

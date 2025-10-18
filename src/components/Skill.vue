@@ -16,13 +16,13 @@
   
   <script setup>
   const logos = [
-    { src: '/assets/logos/dotnet.png', alt: '.NET Core' },
-    { src: '/assets/logos/java.png', alt: 'Java' },
-    { src: '/assets/logos/springboot.png', alt: 'Spring Boot' },
-    { src: '/assets/logos/react.png', alt: 'React' },
-    { src: '/assets/logos/javascript.png', alt: 'JavaScript' },
-    { src: '/assets/logos/sql.png', alt: 'SQL' },
-    { src: '/assets/logos/azure.png', alt: 'Azure' },
+    { src: '../public/assets/dotnet.png', alt: '.NET Core' },
+    { src: '../public/assets/java.png', alt: 'Java' },
+    { src: '../public/assets/springboot.png', alt: 'Spring Boot' },
+    { src: '../public/assets/react.png', alt: 'React' },
+    { src: '../public/assets/javascript.png', alt: 'JavaScript' },
+    { src: '../public/assets/sql.png', alt: 'SQL' },
+    { src: '../public/assets/azure.png', alt: 'Azure' },
   ];
   </script>
   
@@ -51,17 +51,15 @@
   }
   
   .logo {
-    height: 60px;
+    height: 50px;
     width: auto;
-    margin: 0 1.5rem;
-    object-fit: contain;
-    filter: grayscale(100%);
-    transition: filter 0.3s ease;
+    margin: 0 2rem;
   }
-  
-  .logo:hover {
-    filter: grayscale(0%);
+  .logo:hover{
+    transform: scale(1.5);
+    border-radius: 50%;
   }
+ 
   
   /* Animation for infinite scroll */
   @keyframes scroll {

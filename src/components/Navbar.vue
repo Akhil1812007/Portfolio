@@ -8,16 +8,23 @@
             </div>
 
             <div class="col-6 d-flex justify-content-around">
-                <router-link to="/" class="nav-link">Home</router-link>
-                <router-link to="/about" class="nav-link">About</router-link>
-                <router-link to="/skills" class="nav-link">Skills</router-link>
-                <router-link to="/contact" class="nav-link">Contact</router-link>
+                <button class="nav-link btn btn-link" @click="scrollToSection('about-section')">About</button>
+                <button class="nav-link btn btn-link" @click="scrollToSection('skills-section')">Skills</button>
+                <button class="nav-link btn btn-link" @click="scrollToSection('contact-section')">Contact</button>
+      
             </div>
+
         </div>
     </div>
 </template>
 
 <script setup>
+const scrollToSection = (sectionId) => {
+    const section = document.getElementById(sectionId);
+    if (section) {
+        section.scrollIntoView({ behavior: 'smooth' });
+    }
+};
 </script>
 
 <style scoped>
@@ -26,11 +33,13 @@
     height: 50px;
     transition: transform 0.3s ease;
     border-radius: 50%;
+    padding: 2px;
+    margin: 5px;
 
 }
 
 .navbar-logo:hover {
-    transform: scale(1.1);
+    transform: scale(1.5);
     border-radius: 50%;
 }
 
